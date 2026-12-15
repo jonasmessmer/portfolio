@@ -19,20 +19,20 @@ Die Projekte werden in `src/content/projects.json` gepflegt. Die Bearbeitungsmas
 
 Für lokale Änderungen:
 
-1. Terminal 1: `npm run dev`
-2. Terminal 2 im Repository: `npx decap-server`
-3. Öffne `http://localhost:4321/admin/index.html`
+1. Starte `npm run dev`.
+2. Öffne `http://localhost:4321/admin/index.html` in Chrome oder einem anderen Chromium-basierten Browser.
+3. Wähle **Work with Local Repository** und anschließend den Ordner dieses Repositories.
 
-Der lokale Proxy schreibt Änderungen direkt in die Dateien dieses Repositorys. Er ist nur für die lokale Entwicklung gedacht; nicht öffentlich ins Netzwerk freigeben.
+Sveltia CMS bearbeitet die lokalen Dateien direkt; ein Proxy-Server ist nicht erforderlich. Der lokale Workflow benötigt die File System Access API und funktioniert derzeit nicht in Firefox oder Safari.
 
-Für die CMS-Maske auf GitHub Pages muss ein GitHub-OAuth-Backend eingerichtet werden. Decap CMS kann auf GitHub Pages nicht direkt mit GitHub OAuth handeln, da GitHub dafür einen Server benötigt. `repo` in `public/admin/config.yml` ist bereits auf `jonasmessmer/portfolio` gesetzt.
+Für die CMS-Maske auf GitHub Pages verwendet Sveltia CMS einen GitHub-Token:
 
-Eine einfache Option ist ein separater Netlify-Site für die Authentifizierung:
+1. Erstelle auf GitHub ein **Fine-grained personal access token**.
+2. Beschränke den Repository-Zugriff auf `jonasmessmer/portfolio`.
+3. Erteile unter **Repository permissions** die Berechtigung **Contents: Read and write**. **Metadata: Read-only** wird automatisch ergänzt.
+4. Öffne `/admin/`, wähle **Sign in with Token** und füge den Token dort ein. Der Token wird im lokalen Browserspeicher abgelegt; teile ihn nicht im Chat.
 
-1. `site_domain` in `public/admin/config.yml` muss der primären Netlify-Domain des Authentifizierungsprojekts entsprechen (aktuell `portfolio-2qpu.netlify.app`).
-2. Auf Netlify eine separate Site erstellen und dort GitHub als OAuth-Provider aktivieren.
-3. In GitHub unter **Settings → Developer settings → OAuth Apps** eine OAuth-App anlegen. Als Homepage-URL `https://jonasmessmer.github.io/portfolio/` und als Callback-URL `https://api.netlify.com/auth/done` eintragen.
-4. Client-ID und Client-Secret der OAuth-App bei Netlify hinterlegen und die CMS-Maske neu veröffentlichen.
+Die CMS-Konfiguration ist auf `jonasmessmer/portfolio` und den Branch `main` festgelegt. Eine Netlify-OAuth-Konfiguration ist für diese Anmeldung nicht erforderlich.
 
 ## GitHub Pages veröffentlichen
 
