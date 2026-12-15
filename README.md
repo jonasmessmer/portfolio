@@ -25,7 +25,14 @@ Für lokale Änderungen:
 
 Der lokale Proxy schreibt Änderungen direkt in die Dateien dieses Repositorys. Er ist nur für die lokale Entwicklung gedacht; nicht öffentlich ins Netzwerk freigeben.
 
-Für die CMS-Maske auf GitHub Pages müssen `repo` in `public/admin/config.yml` auf `OWNER/REPOSITORY` gesetzt und ein GitHub-OAuth-Backend eingerichtet werden. Decap CMS benötigt für GitHub-Anmeldungen einen Authentifizierungsdienst. Die lokale Maske funktioniert unabhängig davon.
+Für die CMS-Maske auf GitHub Pages muss ein GitHub-OAuth-Backend eingerichtet werden. Decap CMS kann auf GitHub Pages nicht direkt mit GitHub OAuth handeln, da GitHub dafür einen Server benötigt. `repo` in `public/admin/config.yml` ist bereits auf `jonasmessmer/portfolio` gesetzt.
+
+Eine einfache Option ist ein separater Netlify-Site für die Authentifizierung:
+
+1. `site_domain` ist in `public/admin/config.yml` bereits auf `jonasmessmer.github.io` gesetzt.
+2. Auf Netlify eine separate Site erstellen und dort GitHub als OAuth-Provider aktivieren.
+3. In GitHub unter **Settings → Developer settings → OAuth Apps** eine OAuth-App anlegen. Als Homepage-URL `https://jonasmessmer.github.io/portfolio/` und als Callback-URL `https://api.netlify.com/auth/done` eintragen.
+4. Client-ID und Client-Secret der OAuth-App bei Netlify hinterlegen und die CMS-Maske neu veröffentlichen.
 
 ## GitHub Pages veröffentlichen
 

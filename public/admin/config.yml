@@ -1,9 +1,10 @@
-local_backend: true
-
 backend:
   name: github
   repo: jonasmessmer/portfolio
   branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+  site_domain: jonasmessmer.github.io
 
 media_folder: public/images
 public_folder: /images
