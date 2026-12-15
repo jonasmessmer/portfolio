@@ -29,7 +29,7 @@ Für die CMS-Maske auf GitHub Pages muss ein GitHub-OAuth-Backend eingerichtet w
 
 Eine einfache Option ist ein separater Netlify-Site für die Authentifizierung:
 
-1. `site_domain` in `public/admin/config.yml` muss der primären Netlify-Domain des Authentifizierungsprojekts entsprechen (aktuell `portfolio-2apu.netlify.app`).
+1. `site_domain` in `public/admin/config.yml` muss der primären Netlify-Domain des Authentifizierungsprojekts entsprechen (aktuell `portfolio-2qpu.netlify.app`).
 2. Auf Netlify eine separate Site erstellen und dort GitHub als OAuth-Provider aktivieren.
 3. In GitHub unter **Settings → Developer settings → OAuth Apps** eine OAuth-App anlegen. Als Homepage-URL `https://jonasmessmer.github.io/portfolio/` und als Callback-URL `https://api.netlify.com/auth/done` eintragen.
 4. Client-ID und Client-Secret der OAuth-App bei Netlify hinterlegen und die CMS-Maske neu veröffentlichen.
