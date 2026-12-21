@@ -2,27 +2,27 @@
   "projects": [
     {
       "order": 10,
-      "title": "Projekt 01",
-      "slug": "projekt-01",
+      "title": "Flower Plakat",
+      "slug": "flower-plakat",
       "category": "Stillleben",
       "tags": [
-        "Tag 01",
-        "Tag 02"
+        "plakat",
+        "flower"
       ],
-      "year": "20XX",
-      "client": "Client eintragen",
+      "year": "2025",
+      "client": "Privat",
       "clientUrl": "",
       "cover": {
         "src": "/images/Unbenanntes_Projekt.jpg",
-        "alt": "Beispielillustration als Platzhalter für Projekt 01"
+        "alt": "Blumen im Glas."
       },
-      "summary": "Platzhalter für eine kurze Projektbeschreibung.",
-      "description": "Platzhalter: Beschreibe hier die Idee, den Auftrag und den Entstehungsprozess des Projekts.",
-      "role": "Platzhalter für deine Rolle im Projekt",
+      "summary": "Freies Illustrationsprojekt, soll die vergänglichkeit der Zeit Symbolisieren. Einerseitz dir Frühlingsblumen, mit frischem Tau, anderseits lampende Köpfe und die Spinnwebe, welche sich die Zeit bereits zurückholt.",
+      "description": "Freies Illustrationsprojekt, soll die vergänglichkeit der Zeit Symbolisieren. Einerseitz dir Frühlingsblumen, mit frischem Tau, anderseits lampende Köpfe und die Spinnwebe, welche sich die Zeit bereits zurückholt.",
+      "role": "Illustrator",
       "images": [
         {
           "src": "/images/flowers-mockup.png",
-          "alt": "Zusätzliche Beispielillustration als Platzhalter für Projekt 01",
+          "alt": "Das Plakat Blumen im Glas, im Einsatz als A3 Plakat.",
           "caption": "Bildunterschrift als Platzhalter"
         },
         {
