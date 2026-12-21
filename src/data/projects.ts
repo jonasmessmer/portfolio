@@ -31,6 +31,13 @@ export type Project = {
   };
 };
 
+type ProjectEntry = Omit<Project, "video"> & {
+  video?: Project["video"] | null;
+  videoSrc?: string | null;
+  videoTitle?: string;
+  videoPoster?: string | null;
+};
+
 const resolveMediaPath = (path: string) => {
   if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(path)) return path;
   return `${baseUrl}${path.replace(/^\/+/, "")}`;
@@ -42,18 +49,23 @@ const resolveImage = (image: ProjectImage): ProjectImage => ({
 });
 
 export const projects: Project[] = projectData.projects
-  .map((project) => ({
-    ...project,
-    cover: resolveImage(project.cover),
-    images: project.images.map(resolveImage),
-    ...(project.video && {
-      video: {
-        ...project.video,
-        src: resolveMediaPath(project.video.src),
-        ...(project.video.poster && {
-          poster: resolveMediaPath(project.video.poster),
-        }),
-      },
-    }),
-  }))
+  .map(({ video, videoSrc, videoTitle, videoPoster, ...project }: ProjectEntry) => {
+    const videoPath = videoSrc || video?.src;
+    const posterPath = videoPoster || video?.poster;
+
+    return {
+      ...project,
+      cover: resolveImage(project.cover),
+      images: project.images.map(resolveImage),
+      ...(videoPath && {
+        video: {
+          src: resolveMediaPath(videoPath),
+          title: videoTitle ?? video?.title ?? "",
+          ...(posterPath && {
+            poster: resolveMediaPath(posterPath),
+          }),
+        },
+      }),
+    };
+  })
   .sort((a, b) => a.order - b.order);

@@ -43,7 +43,12 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
             ))}
             {project.video && (
               <figure class="project-gallery-slide">
-                <video controls preload="metadata" poster={project.video.poster}>
+                <video
+                  controls
+                  preload="metadata"
+                  poster={project.video.poster}
+                  aria-label={project.video.title || project.title}
+                >
                   <source src={project.video.src} />
                   Dein Browser unterstützt eingebettete Videos nicht.
                 </video>
