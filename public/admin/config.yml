@@ -94,7 +94,7 @@ collections:
                     name: src
                     widget: file
                     accept: image/*,video/mp4,video/quicktime,video/webm,video/ogg,.mp4,.mov,.m4v,.webm,.ogv,.ogg
-                    hint: Du kannst ein Bild direkt durch ein Video ersetzen oder hier ein neues Medium hochladen. Videos bis 100 MB; MP4 (H.264) wird empfohlen.
+                    hint: Du kannst ein Bild direkt durch ein Video ersetzen oder hier ein neues Medium hochladen. Videos bis 100 MB; MP4 (H.264) wird empfohlen. GIFs automatisch und endlos abspielen lassen.
                     media_folder: /public/media
                     public_folder: /media
                   - label: Alternativtext oder Videotitel
