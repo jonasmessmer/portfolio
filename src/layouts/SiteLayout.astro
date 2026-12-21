@@ -66,22 +66,23 @@ const aboutHref = `${baseUrl}about/`;
     <nav class="header-nav" aria-label="Hauptnavigation">
       <a class:list={["nav-link", { active: !isAbout }]} href={homeHref}>Work</a>
       <a class:list={["nav-link", { active: isAbout }]} href={aboutHref}>About</a>
-      <a class="nav-link" href="mailto:hello@example.com">Contact</a>
+      <a class="nav-link" href="mailto:mail@jonasmessmer.ch">Contact</a>
     </nav>
     <main>
       <slot />
     </main>
-    {!isHome && !isAbout && (
-      <footer class="site-footer">
-        <a class="brand footer-brand" href={homeHref} aria-label="Jonas Messmer, Startseite">
-          <SmileMark />
-          <span class="brand-name">jonas messmer</span>
-        </a>
-        <p>Platzhalter für einen kurzen Schlusssatz.</p>
-        <a class="footer-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
-        <small>© {new Date().getFullYear()} Jonas Messmer</small>
-      </footer>
-    )}
+    <footer class="site-footer">
+      <a class="brand footer-brand" href={homeHref} aria-label="Jonas Messmer, Startseite">
+        <SmileMark />
+        <span class="brand-name">jonas messmer</span>
+      </a>
+      <nav class="footer-legal-links" aria-label="Rechtliche Informationen">
+        <a href={`${baseUrl}impressum/`}>Impressum</a>
+        <a href={`${baseUrl}cookies/`}>Cookies</a>
+      </nav>
+      <a class="footer-email" href="mailto:mail@jonasmessmer.ch">mail@jonasmessmer.ch <span aria-hidden="true">↗</span></a>
+      <small>© {new Date().getFullYear()} Jonas Messmer</small>
+    </footer>
     <script>
       const themeToggle = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
       const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
