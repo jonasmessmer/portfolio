@@ -4,7 +4,9 @@
       "order": 10,
       "title": "Flower Plakat",
       "slug": "flower-plakat",
-      "categories": ["Stillleben"],
+      "categories": [
+        "Stillleben"
+      ],
       "tags": [
         "plakat",
         "flower"
@@ -31,13 +33,19 @@
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
+      "videoSrc": "",
+      "videoTitle": "",
+      "videoPoster": "",
+      "category": "Stillleben",
       "video": null
     },
     {
       "order": 20,
       "title": "Projekt 02",
       "slug": "projekt-02",
-      "categories": ["Editorial"],
+      "categories": [
+        "Editorial"
+      ],
       "tags": [
         "Tag 01",
         "Tag 02"
@@ -64,13 +72,19 @@
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
+      "videoSrc": "",
+      "videoTitle": "",
+      "videoPoster": "",
+      "category": "",
       "video": null
     },
     {
       "order": 30,
       "title": "Projekt 03",
       "slug": "projekt-03",
-      "categories": ["Bücher"],
+      "categories": [
+        "Bücher"
+      ],
       "tags": [
         "Tag 01",
         "Tag 02"
@@ -97,13 +111,19 @@
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
+      "videoSrc": "",
+      "videoTitle": "",
+      "videoPoster": "",
+      "category": "",
       "video": null
     },
     {
       "order": 40,
       "title": "Projekt 04",
       "slug": "projekt-04",
-      "categories": ["Stillleben"],
+      "categories": [
+        "Stillleben"
+      ],
       "tags": [
         "Tag 01",
         "Tag 02"
@@ -130,13 +150,19 @@
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
+      "videoSrc": "",
+      "videoTitle": "",
+      "videoPoster": "",
+      "category": "",
       "video": null
     },
     {
       "order": 50,
       "title": "Flyer",
       "slug": "flyer-schaffhausen",
-      "categories": ["Editorial"],
+      "categories": [
+        "Editorial"
+      ],
       "tags": [
         "Flyer",
         "Schaffhausen"
@@ -163,6 +189,10 @@
           "caption": "Flyer, Innenansicht"
         }
       ],
+      "videoSrc": "",
+      "videoTitle": "",
+      "videoPoster": "",
+      "category": "",
       "video": null
     }
   ]
