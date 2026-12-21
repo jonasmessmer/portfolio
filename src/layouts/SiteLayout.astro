@@ -1,5 +1,7 @@
 ---
 import "../styles/global.css";
+import SmileMark from "../components/SmileMark.astro";
+import ThemeMark from "../components/ThemeMark.astro";
 
 type Props = {
   title?: string;
@@ -7,7 +9,7 @@ type Props = {
 };
 
 const {
-  title = "Kroko Illustration",
+  title = "Jonas Messmer",
   description = "Illustration portfolio — project text and contact details are placeholders.",
 } = Astro.props;
 const path = Astro.url.pathname.replace(/\/+$/, "") || "/";
@@ -43,25 +45,11 @@ const aboutHref = `${baseUrl}about/`;
       }
     </script>
   </head>
-  <body>
+  <body class:list={{ "home-page": isHome }}>
     <header class="site-header">
-      <a class="brand" href={homeHref} aria-label="Kroko Illustration, Startseite">
-        <svg class="kroko-mark" viewBox="0 0 64 64" aria-hidden="true">
-          <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.5" />
-          <path
-            class="kroko-mark-inner"
-            d="M25 15v34m1-18 17-16M27 32l18 17"
-            fill="none"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="3"
-          />
-        </svg>
-        <span class="brand-copy">
-          <span class="brand-title">KROKO</span>
-          <span class="brand-subtitle">Illustration</span>
-        </span>
+      <a class="brand" href={homeHref} aria-label="Jonas Messmer, Startseite">
+        <SmileMark />
+        <span class="brand-name">jonas messmer</span>
       </a>
     </header>
     <button
@@ -72,7 +60,8 @@ const aboutHref = `${baseUrl}about/`;
       title="Zum dunklen Design wechseln"
       aria-pressed="false"
     >
-      <span aria-hidden="true">☾</span>
+      <ThemeMark mode="light" />
+      <ThemeMark mode="dark" />
     </button>
     <nav class="header-nav" aria-label="Hauptnavigation">
       <a class:list={["nav-link", { active: !isAbout }]} href={homeHref}>Work</a>
@@ -84,41 +73,26 @@ const aboutHref = `${baseUrl}about/`;
     </main>
     {!isHome && !isAbout && (
       <footer class="site-footer">
-        <a class="brand footer-brand" href={homeHref} aria-label="Kroko Illustration, Startseite">
-          <svg class="kroko-mark" viewBox="0 0 64 64" aria-hidden="true">
-            <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.5" />
-            <path
-              d="M25 15v34m1-18 17-16M27 32l18 17"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="3"
-            />
-          </svg>
-          <span class="brand-copy">
-            <span class="brand-title">KROKO</span>
-            <span class="brand-subtitle">Illustration</span>
-          </span>
+        <a class="brand footer-brand" href={homeHref} aria-label="Jonas Messmer, Startseite">
+          <SmileMark />
+          <span class="brand-name">jonas messmer</span>
         </a>
         <p>Platzhalter für einen kurzen Schlusssatz.</p>
         <a class="footer-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
-        <small>© {new Date().getFullYear()} Kroko Illustration</small>
+        <small>© {new Date().getFullYear()} Jonas Messmer</small>
       </footer>
     )}
     <script>
       const themeToggle = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
       const themeColor = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-      const themeIcon = themeToggle?.querySelector("span");
 
-      if (themeToggle && themeColor && themeIcon) {
+      if (themeToggle && themeColor) {
         const updateThemeToggle = () => {
           const isDark = document.documentElement.dataset.theme === "dark";
           const label = isDark ? "Zum hellen Design wechseln" : "Zum dunklen Design wechseln";
           themeToggle.setAttribute("aria-label", label);
           themeToggle.setAttribute("title", label);
           themeToggle.setAttribute("aria-pressed", String(isDark));
-          themeIcon.textContent = isDark ? "☀" : "☾";
           themeColor.content = isDark ? "#000000" : "#f6f6f6";
         };
 
@@ -134,6 +108,19 @@ const aboutHref = `${baseUrl}about/`;
             console.error("Unable to save the selected color theme.", error);
           }
         });
+      }
+
+      const siteHeader = document.querySelector<HTMLElement>(".site-header");
+      if (siteHeader) {
+        let scrollEndTimeout: number | undefined;
+
+        window.addEventListener("scroll", () => {
+          siteHeader.classList.add("is-scrolling");
+          window.clearTimeout(scrollEndTimeout);
+          scrollEndTimeout = window.setTimeout(() => {
+            siteHeader.classList.remove("is-scrolling");
+          }, 160);
+        }, { passive: true });
       }
     </script>
   </body>

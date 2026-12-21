@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
 
 :root {
@@ -17,7 +18,7 @@
   --filter-pill-selected: var(--accent-highlight);
   --bottom-nav-surface: var(--paper);
   --bottom-nav-active: var(--accent-highlight);
-  font-family: "Space Grotesk", sans-serif;
+  font-family: "Bricolage Grotesque", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -43,7 +44,6 @@ html {
 }
 
 body {
-  isolation: isolate;
   margin: 0;
   background: var(--paper);
   color: var(--ink);
@@ -135,44 +135,65 @@ button:focus-visible {
   color: inherit;
 }
 
-.site-header .brand {
-  filter: drop-shadow(0 0 1px var(--ink));
-}
-
-.kroko-mark {
-  width: 66px;
-  height: 66px;
+.smile-mark {
+  width: 50px;
+  height: 50px;
   flex: 0 0 auto;
 }
 
-.kroko-mark-inner {
-  transform-origin: 32px 32px;
-  transition: transform 180ms ease;
+.smile-mark-face {
+  transition: opacity 240ms ease;
 }
 
-.brand:hover .kroko-mark-inner {
-  transform: rotate(12deg);
+.smile-mark-face--down {
+  opacity: 1;
 }
 
-.brand-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
+.smile-mark-face--up {
+  opacity: 0;
 }
 
-.brand-title {
-  font-size: 25px;
-  font-weight: 700;
-  letter-spacing: -0.075em;
-  line-height: 0.9;
+:root[data-theme="dark"] .smile-mark-face--down {
+  opacity: 0;
 }
 
-.brand-subtitle {
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
+:root[data-theme="dark"] .smile-mark-face--up {
+  opacity: 1;
+}
+
+.smile-mark-scroll-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: smile-mark-rotation 6s linear infinite paused;
+}
+
+.site-header.is-scrolling .smile-mark-scroll-spin {
+  animation-play-state: running;
+}
+
+.smile-mark-theme-turn {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+:root[data-theme="dark"] .smile-mark-theme-turn {
+  transform: rotate(360deg);
+}
+
+@keyframes smile-mark-rotation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.brand-name {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.06em;
   line-height: 1;
-  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .header-nav {
@@ -217,30 +238,51 @@ button:focus-visible {
 .theme-toggle {
   position: fixed;
   z-index: 140;
-  top: 14px;
+  top: 20px;
   right: clamp(12px, 1.8vw, 24px);
   display: grid;
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   place-items: center;
   margin-left: 0;
   padding: 0;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-  background: var(--paper);
-  color: var(--ink);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
   cursor: pointer;
   font: inherit;
-  font-size: 17px;
   line-height: 1;
-  mix-blend-mode: normal;
-  transition: background-color 160ms ease, color 160ms ease;
+  mix-blend-mode: difference;
+  transition: opacity 160ms ease;
 }
 
 .theme-toggle:hover {
-  border-color: var(--accent-highlight);
-  background: var(--accent-highlight);
-  color: #fff;
+  opacity: 0.72;
+}
+
+.theme-mark {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: opacity 240ms ease;
+}
+
+.theme-mark--light {
+  opacity: 1;
+}
+
+.theme-mark--dark {
+  opacity: 0;
+}
+
+:root[data-theme="dark"] .theme-mark--light {
+  opacity: 0;
+}
+
+:root[data-theme="dark"] .theme-mark--dark {
+  opacity: 1;
 }
 
 .eyebrow {
@@ -581,7 +623,9 @@ h2 em {
   color: var(--ink);
   cursor: pointer;
   font: inherit;
-  font-size: 24px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
   line-height: 1;
   opacity: 0;
   pointer-events: none;
@@ -619,9 +663,10 @@ h2 em {
 .about-statement {
   margin: 0;
   align-self: start;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Bricolage Grotesque", sans-serif;
   font-size: clamp(36px, min(5.1vw, 8vh), 90px);
-  font-weight: 600;
+  font-weight: 520;
+  font-variation-settings: "opsz" 72, "wdth" 92, "wght" 520;
   letter-spacing: -0.045em;
   line-height: 0.98;
   animation: about-slide-in 680ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
@@ -629,18 +674,22 @@ h2 em {
 
 .about-color--figuren {
   color: var(--color-figuren);
+  font-variation-settings: "opsz" 96, "wdth" 100, "wght" 720;
 }
 
 .about-color--editorial {
   color: var(--color-editorial);
+  font-variation-settings: "opsz" 48, "wdth" 78, "wght" 480;
 }
 
 .about-color--buecher {
   color: var(--color-buecher);
+  font-variation-settings: "opsz" 72, "wdth" 92, "wght" 680;
 }
 
 .about-color--stillleben {
   color: var(--color-stillleben);
+  font-variation-settings: "opsz" 24, "wdth" 100, "wght" 360;
 }
 
 .about-bottom {
@@ -669,9 +718,10 @@ h2 em {
 
 .about-detail p {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Bricolage Grotesque", sans-serif;
   font-size: clamp(15px, 1.35vw, 19px);
   font-weight: 400;
+  font-variation-settings: "opsz" 24, "wdth" 92, "wght" 400;
   line-height: 1.35;
 }
 
@@ -716,6 +766,7 @@ h2 em {
   flex-wrap: wrap;
   gap: 9px;
   color: var(--coral);
+  font-family: "Space Grotesk", sans-serif;
   font-size: 13px;
   font-weight: 700;
 }
@@ -880,6 +931,7 @@ h2 em {
 
 .project-title-group h1 {
   margin: 0;
+  font-family: "Space Grotesk", sans-serif;
   font-size: clamp(40px, 6vw, 76px);
   font-weight: 800;
   letter-spacing: -0.075em;
@@ -987,23 +1039,16 @@ h2 em {
 
 .project-info-brand {
   display: inline-flex;
-  flex-direction: column;
-  gap: 2px;
   color: inherit;
+  font-family: "Space Grotesk", sans-serif;
   line-height: 1;
 }
 
 .project-info-brand span {
   font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -0.07em;
-}
-
-.project-info-brand small {
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
 }
 
 .project-info-close {
@@ -1082,7 +1127,7 @@ h2 em {
 
 .project-info-heading h2 {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Space Grotesk", sans-serif;
   font-size: clamp(30px, 2.8vw, 42px);
   font-weight: 400;
   letter-spacing: -0.04em;
@@ -1092,7 +1137,7 @@ h2 em {
 .project-info-titleline .detail-tags {
   gap: 10px;
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Space Grotesk", sans-serif;
   font-size: clamp(20px, 2vw, 30px);
   font-weight: 400;
 }
@@ -1154,9 +1199,10 @@ h2 em {
   max-width: 1400px;
   margin: 0;
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Bricolage Grotesque", sans-serif;
   font-size: clamp(36px, 3.4vw, 58px);
   font-weight: 400;
+  font-variation-settings: "opsz" 96, "wdth" 92, "wght" 400;
   letter-spacing: -0.025em;
   line-height: 1.12;
 }
@@ -1297,6 +1343,10 @@ h2 em {
     right: 16px;
   }
 
+  body.home-page .theme-toggle {
+    top: 70px;
+  }
+
   .site-footer {
     grid-template-columns: 1fr 1fr;
   }
@@ -1324,17 +1374,13 @@ h2 em {
     gap: 6px;
   }
 
-  .kroko-mark {
-    width: 46px;
-    height: 46px;
+  .smile-mark {
+    width: 40px;
+    height: 40px;
   }
 
-  .brand-title {
-    font-size: 17px;
-  }
-
-  .brand-subtitle {
-    font-size: 7px;
+  .brand-name {
+    font-size: 14px;
   }
 
   .header-nav {
@@ -1346,12 +1392,6 @@ h2 em {
     min-height: 36px;
     padding-inline: 16px;
     font-size: 12px;
-  }
-
-  .theme-toggle {
-    width: 34px;
-    height: 34px;
-    font-size: 14px;
   }
 
   .text-link {
@@ -1372,6 +1412,10 @@ h2 em {
     width: fit-content;
     margin: 0 auto 12px;
     transform: none;
+  }
+
+  body.home-page .theme-toggle {
+    top: 72px;
   }
 
   .filter-row {
@@ -1491,10 +1535,6 @@ h2 em {
 
   .project-info-brand span {
     font-size: 17px;
-  }
-
-  .project-info-brand small {
-    font-size: 7px;
   }
 
   .project-info-close {
@@ -1622,11 +1662,6 @@ h2 em {
     padding-inline: 6px;
   }
 
-  .theme-toggle {
-    width: 30px;
-    height: 30px;
-  }
-
   .project-grid {
     grid-template-columns: 1fr;
   }
@@ -1702,6 +1737,16 @@ h2 em {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .smile-mark-scroll-spin {
+    animation: none;
+  }
+
+  .smile-mark-theme-turn,
+  .smile-mark-face,
+  .theme-mark {
+    transition: none;
   }
 
   .about-statement,

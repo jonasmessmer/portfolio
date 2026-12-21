@@ -19,7 +19,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 ---
 
 <SiteLayout
-  title={`${project.title} — Kroko Illustration`}
+  title={`${project.title} — Jonas Messmer`}
   description={project.summary}
 >
   <article
@@ -70,7 +70,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
           </div>
 
           <a class="project-next-trigger" href={`${baseUrl}projects/${nextProject.slug}/`}>
-            NEXT PROJECT <span aria-hidden="true">↗</span>
+            NEXT PROJECT
           </a>
         </div>
       </div>
@@ -83,9 +83,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
       >
         <div class="project-info-inner">
           <div class="project-info-topline">
-            <a class="project-info-brand" href={baseUrl} aria-label="Kroko Illustration, alle Projekte">
-              <span>KROKO</span>
-              <small>Illustration</small>
+            <a class="project-info-brand" href={baseUrl} aria-label="Jonas Messmer, alle Projekte">
+              <span>jonas messmer</span>
             </a>
             <button class="project-info-close" type="button" data-project-info-close>
               Schließen <span aria-hidden="true">×</span>
@@ -155,7 +154,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
           <div class="project-info-footer">
             <a class="back-link" href={baseUrl}>Alle Projekte <span aria-hidden="true">↗</span></a>
             <a class="next-project" href={`${baseUrl}projects/${nextProject.slug}/`}>
-              Nächstes Projekt: {nextProject.title} <span aria-hidden="true">↗</span>
+              Nächstes Projekt: {nextProject.title}
             </a>
           </div>
         </div>
