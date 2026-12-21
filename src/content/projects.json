@@ -28,16 +28,16 @@
           "caption": "Bildunterschrift als Platzhalter"
         },
         {
-          "src": "/images/little-rituals-studies.svg",
-          "alt": "Farb- und Figurenstudien als Platzhalter für Projekt 01",
+          "src": "/images/FLOWERS-low.mov",
+          "alt": "Prozess der Illustration",
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
-      "videoSrc": "",
-      "videoTitle": "",
-      "videoPoster": "",
       "category": "Stillleben",
-      "video": null
+      "video": null,
+      "videoPoster": "",
+      "videoSrc": "",
+      "videoTitle": ""
     },
     {
       "order": 20,
@@ -72,11 +72,11 @@
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
-      "videoSrc": "",
-      "videoTitle": "",
-      "videoPoster": "",
       "category": "",
-      "video": null
+      "video": null,
+      "videoPoster": "",
+      "videoSrc": "",
+      "videoTitle": ""
     },
     {
       "order": 30,
@@ -111,11 +111,11 @@
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
-      "videoSrc": "",
-      "videoTitle": "",
-      "videoPoster": "",
       "category": "",
-      "video": null
+      "video": null,
+      "videoPoster": "",
+      "videoSrc": "",
+      "videoTitle": ""
     },
     {
       "order": 40,
@@ -150,11 +150,11 @@
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
       ],
-      "videoSrc": "",
-      "videoTitle": "",
-      "videoPoster": "",
       "category": "",
-      "video": null
+      "video": null,
+      "videoPoster": "",
+      "videoSrc": "",
+      "videoTitle": ""
     },
     {
       "order": 50,
@@ -189,11 +189,11 @@
           "caption": "Flyer, Innenansicht"
         }
       ],
-      "videoSrc": "",
-      "videoTitle": "",
-      "videoPoster": "",
       "category": "",
-      "video": null
+      "video": null,
+      "videoPoster": "",
+      "videoSrc": "",
+      "videoTitle": ""
     }
   ]
 }
