@@ -1,6 +1,6 @@
 ---
 import SiteLayout from "../layouts/SiteLayout.astro";
-import { projects } from "../data/projects";
+import { isVideoMedia, projects } from "../data/projects";
 
 const categories = [...new Set(projects.flatMap((project) => project.categories))];
 const categoryKey = (category: string) => category.toLowerCase().trim().replace(/\s+/g, "-");
@@ -41,7 +41,10 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 
     <div class="project-grid">
       {projects.map((project, index) => {
-        const previewSlides = [project.cover, ...project.images];
+        const previewSlides = [
+          project.cover,
+          ...project.images.filter((media) => !isVideoMedia(media.src)),
+        ];
         const projectHref = `${baseUrl}projects/${project.slug}/`;
 
         return (

@@ -1,6 +1,6 @@
 ---
 import SiteLayout from "../../layouts/SiteLayout.astro";
-import { projects } from "../../data/projects";
+import { isVideoMedia, projects } from "../../data/projects";
 
 export function getStaticPaths() {
   return projects.map((project) => ({
@@ -28,18 +28,27 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
   >
     <section class="project-horizontal-scroll" data-horizontal-gallery>
       <div class="project-gallery-stage" data-gallery-stage>
-        <div class="project-gallery-viewport" role="region" aria-label={`${project.title} Bilder`}>
+        <div class="project-gallery-viewport" role="region" aria-label={`${project.title} Bilder und Videos`}>
           <div class="project-gallery-track" data-gallery-track>
-            {galleryImages.map((image, index) => (
-              <figure
-                class="project-gallery-slide"
-                data-lightbox-trigger
-                role="button"
-                tabindex="0"
-                aria-label={`Bild vergrößern: ${image.alt}`}
-              >
-                <img src={image.src} alt={image.alt} loading={index === 0 ? "eager" : "lazy"} />
-              </figure>
+            {galleryImages.map((media, index) => (
+              isVideoMedia(media.src) ? (
+                <figure class="project-gallery-slide">
+                  <video controls preload="metadata" aria-label={media.alt}>
+                    <source src={media.src} />
+                    Dein Browser unterstützt eingebettete Videos nicht.
+                  </video>
+                </figure>
+              ) : (
+                <figure
+                  class="project-gallery-slide"
+                  data-lightbox-trigger
+                  role="button"
+                  tabindex="0"
+                  aria-label={`Bild vergrößern: ${media.alt}`}
+                >
+                  <img src={media.src} alt={media.alt} loading={index === 0 ? "eager" : "lazy"} />
+                </figure>
+              )
             ))}
             {project.video && (
               <figure class="project-gallery-slide">
@@ -98,7 +107,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 
           <div class="project-info-content">
             <div class="project-info-thumbnails" aria-hidden="true">
-              {galleryImages.map((image, index) => (
+              {galleryImages.filter((media) => !isVideoMedia(media.src)).map((image, index) => (
                 <img
                   src={image.src}
                   alt=""

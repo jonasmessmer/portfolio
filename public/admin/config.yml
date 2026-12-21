@@ -85,37 +85,25 @@ collections:
               - label: Rolle
                 name: role
                 widget: string
-              - label: Weitere Bilder
+              - label: Bilder und Videos
                 name: images
                 widget: list
                 collapsed: true
                 fields:
-                  - label: Bild
+                  - label: Datei (Bild oder Video)
                     name: src
-                    widget: image
-                  - label: Alternativtext
+                    widget: file
+                    accept: image/*,video/mp4,video/quicktime,video/webm,video/ogg,.mp4,.mov,.m4v,.webm,.ogv,.ogg
+                    hint: Du kannst ein Bild direkt durch ein Video ersetzen oder hier ein neues Medium hochladen. Videos bis 100 MB; MP4 (H.264) wird empfohlen.
+                    media_folder: /public/media
+                    public_folder: /media
+                  - label: Alternativtext oder Videotitel
                     name: alt
                     widget: string
                   - label: Bildunterschrift
                     name: caption
                     widget: string
                     required: false
-              - label: Videodatei
-                name: videoSrc
-                widget: file
-                required: false
-                accept: video/*
-                hint: MP4, MOV und WebM werden akzeptiert. Für breite Browser-Kompatibilität MP4 (H.264) verwenden.
-                media_folder: /public/videos
-                public_folder: /videos
-              - label: Videotitel
-                name: videoTitle
-                widget: string
-                required: false
-              - label: Vorschaubild
-                name: videoPoster
-                widget: image
-                required: false
   - name: categories
     label: Kategorien
     label_singular: Kategorie

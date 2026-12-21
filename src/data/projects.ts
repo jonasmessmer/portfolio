@@ -4,7 +4,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
 
-export type ProjectImage = {
+export type ProjectMedia = {
   src: string;
   alt: string;
   caption?: string;
@@ -19,11 +19,11 @@ export type Project = {
   year: string;
   client: string;
   clientUrl?: string;
-  cover: ProjectImage;
+  cover: ProjectMedia;
   summary: string;
   description: string;
   role: string;
-  images: ProjectImage[];
+  images: ProjectMedia[];
   video?: {
     src: string;
     title: string;
@@ -43,10 +43,13 @@ const resolveMediaPath = (path: string) => {
   return `${baseUrl}${path.replace(/^\/+/, "")}`;
 };
 
-const resolveImage = (image: ProjectImage): ProjectImage => ({
-  ...image,
-  src: resolveMediaPath(image.src),
+const resolveMedia = (media: ProjectMedia): ProjectMedia => ({
+  ...media,
+  src: resolveMediaPath(media.src),
 });
+
+export const isVideoMedia = (src: string) =>
+  /\.(?:mp4|mov|m4v|webm|ogv|ogg)(?:[?#].*)?$/i.test(src);
 
 export const projects: Project[] = projectData.projects
   .map(({ video, videoSrc, videoTitle, videoPoster, ...project }: ProjectEntry) => {
@@ -55,8 +58,8 @@ export const projects: Project[] = projectData.projects
 
     return {
       ...project,
-      cover: resolveImage(project.cover),
-      images: project.images.map(resolveImage),
+      cover: resolveMedia(project.cover),
+      images: project.images.map(resolveMedia),
       ...(videoPath && {
         video: {
           src: resolveMediaPath(videoPath),
