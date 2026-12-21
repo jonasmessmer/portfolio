@@ -2,7 +2,8 @@
 import SiteLayout from "../layouts/SiteLayout.astro";
 import { projects } from "../data/projects";
 
-const categories = [...new Set(projects.map((project) => project.category))];
+const categories = [...new Set(projects.flatMap((project) => project.categories))];
+const categoryKey = (category: string) => category.toLowerCase().trim().replace(/\s+/g, "-");
 const baseUrl = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
@@ -29,7 +30,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
           <button
             class="filter-button"
             type="button"
-            data-filter={category.toLowerCase().replaceAll(" ", "-")}
+            data-filter={categoryKey(category)}
             aria-pressed="false"
           >
             {category}
@@ -48,7 +49,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
             class="project-card"
             data-project-card
             data-project-preview
-            data-project-category={project.category.toLowerCase().replaceAll(" ", "-")}
+            data-project-categories={project.categories.map(categoryKey).join(" ")}
           >
             <div class="project-image">
               <a class="project-image-link" href={projectHref} aria-label={`Open ${project.title}`}>
@@ -140,13 +141,14 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     });
 
     cards.forEach((card) => {
-      const category = card.dataset.projectCategory;
+      const categories = card.dataset.projectCategories?.split(" ").filter(Boolean);
 
-      if (!category) {
-        throw new Error("Project card is missing its category.");
+      if (!categories?.length) {
+        throw new Error("Project card is missing its categories.");
       }
 
-      card.hidden = selectedCategories.size > 0 && !selectedCategories.has(category);
+      card.hidden = selectedCategories.size > 0
+        && !categories.some((category) => selectedCategories.has(category));
     });
   };
 

@@ -24,7 +24,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 >
   <article
     class="project-detail"
-    data-project-category={project.category.toLowerCase().replaceAll(" ", "-")}
+    data-project-category={project.categories[0]?.toLowerCase().replace(/\s+/g, "-") ?? ""}
   >
     <section class="project-horizontal-scroll" data-horizontal-gallery>
       <div class="project-gallery-stage" data-gallery-stage>

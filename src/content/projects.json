@@ -4,7 +4,7 @@
       "order": 10,
       "title": "Flower Plakat",
       "slug": "flower-plakat",
-      "category": "Stillleben",
+      "categories": ["Stillleben"],
       "tags": [
         "plakat",
         "flower"
@@ -37,7 +37,7 @@
       "order": 20,
       "title": "Projekt 02",
       "slug": "projekt-02",
-      "category": "Editorial",
+      "categories": ["Editorial"],
       "tags": [
         "Tag 01",
         "Tag 02"
@@ -70,7 +70,7 @@
       "order": 30,
       "title": "Projekt 03",
       "slug": "projekt-03",
-      "category": "Bücher",
+      "categories": ["Bücher"],
       "tags": [
         "Tag 01",
         "Tag 02"
@@ -103,7 +103,7 @@
       "order": 40,
       "title": "Projekt 04",
       "slug": "projekt-04",
-      "category": "Stillleben",
+      "categories": ["Stillleben"],
       "tags": [
         "Tag 01",
         "Tag 02"
@@ -136,7 +136,7 @@
       "order": 50,
       "title": "Flyer",
       "slug": "flyer-schaffhausen",
-      "category": "Editorial",
+      "categories": ["Editorial"],
       "tags": [
         "Flyer",
         "Schaffhausen"

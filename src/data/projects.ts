@@ -14,7 +14,7 @@ export type Project = {
   order: number;
   slug: string;
   title: string;
-  category: string;
+  categories: string[];
   tags: string[];
   year: string;
   client: string;

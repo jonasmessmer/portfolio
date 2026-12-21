@@ -20,7 +20,7 @@ collections:
             name: projects
             widget: list
             collapsed: true
-            summary: "{{fields.title}} — {{fields.category}}"
+            summary: "{{fields.title}} — {{fields.categories}}"
             fields:
               - label: Reihenfolge
                 name: order
@@ -37,14 +37,18 @@ collections:
                 pattern:
                   - "^[a-z0-9]+(?:-[a-z0-9]+)*$"
                   - "Nur Kleinbuchstaben, Zahlen und Bindestriche verwenden."
-              - label: Kategorie
-                name: category
-                widget: select
-                options:
-                  - Figuren
-                  - Editorial
-                  - Bücher
-                  - Stillleben
+              - label: Kategorien
+                name: categories
+                widget: relation
+                collection: categories
+                multiple: true
+                dropdown_threshold: 20
+                search_fields:
+                  - title
+                display_fields:
+                  - title
+                value_field: "{{title}}"
+                hint: Wähle mehrere bestehende Kategorien oder füge hier direkt eine neue hinzu.
               - label: Tags
                 name: tags
                 widget: list
@@ -104,6 +108,8 @@ collections:
                   - label: Videodatei
                     name: src
                     widget: file
+                    accept: video/*
+                    hint: Unterstützt unter anderem MP4, MOV und WebM. Für breite Browser-Kompatibilität MP4 (H.264) verwenden.
                     media_folder: public/videos
                     public_folder: /videos
                   - label: Videotitel
@@ -113,3 +119,13 @@ collections:
                     name: poster
                     widget: image
                     required: false
+  - name: categories
+    label: Kategorien
+    label_singular: Kategorie
+    folder: src/data/categories
+    slug: "{{slug}}"
+    fields:
+      - label: Name
+        name: title
+        widget: string
+        unique: true
