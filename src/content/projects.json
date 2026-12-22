@@ -296,6 +296,64 @@
           "caption": ""
         }
       ]
+    },
+    {
+      "order": 80,
+      "title": "Lauberhornrennen",
+      "slug": "lauberhorn",
+      "categories": [
+        "Editorial",
+        "Figuren"
+      ],
+      "tags": [
+        "Ski",
+        "Sport",
+        "Lauberhornrennen",
+        "Bruno Kernen"
+      ],
+      "year": "2018",
+      "client": "SPORT Magazin",
+      "clientUrl": "",
+      "cover": {
+        "src": "/images/04_Hannegschuss.png",
+        "alt": "Lauberhornrennen Hannegschuss Illustration"
+      },
+      "showCoverInDetail": true,
+      "summary": "Die Schlüsselstellen der Lauberhornabfahrt: Bruno Kernen kommentiert, ich illustriere. Er weiss, wie sie sich fahren, ich durfte sie im Trockenen zeichnen.",
+      "description": "Die Schlüsselstellen der Lauberhornabfahrt: Bruno Kernen kommentiert, ich illustriere. Er weiss, wie sie sich fahren, ich durfte sie im Trockenen zeichnen.",
+      "role": "Illustrator",
+      "images": [
+        {
+          "src": "/media/lauberhornrennen.png",
+          "alt": "Lauberhornrennen Illustration",
+          "caption": ""
+        },
+        {
+          "src": "/media/03_Kernen-S.png",
+          "alt": "Lauberhornrennen Kernen S Illustration",
+          "caption": ""
+        },
+        {
+          "src": "/media/05_Silberhornsprung.png",
+          "alt": "Lauberhornrennen Silberhorn Sprung Illustration",
+          "caption": ""
+        },
+        {
+          "src": "/media/01_Start.png",
+          "alt": "Lauberhornrennen Start Illustration",
+          "caption": ""
+        },
+        {
+          "src": "/media/07_Ziel_2.png",
+          "alt": "Lauberhornrennen Zielraum Illustration",
+          "caption": ""
+        },
+        {
+          "src": "/media/Bruno Kernen.png",
+          "alt": "Lauberhornrennen Bruno Kernen Illustration",
+          "caption": ""
+        }
+      ]
     }
   ]
 }
