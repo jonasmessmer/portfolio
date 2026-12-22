@@ -166,13 +166,14 @@
       ],
       "tags": [
         "Flyer",
-        "Schaffhausen"
+        "Schaffhausen",
+        "Isometrisch"
       ],
       "year": "2022",
       "client": "Kinder- und Jugenddienst Schaffhausen",
       "clientUrl": "https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Erziehungsdepartement/Dienststelle-Sport--Familie-und-Jugend/Kinder--und-Jugenddienst-58540-DE.html",
       "cover": {
-        "src": "/images/flyer-schaffhausen-illustration.png",
+        "src": "/images/illustration final small.png",
         "alt": "Gelb-schwarze Illustration für den Flyer des Kinder- und Jugenddienstes Schaffhausen"
       },
       "summary": "Flyer mit individueller Illustration für den Kinder- und Jugenddienst Schaffhausen.",
