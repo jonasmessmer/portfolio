@@ -112,13 +112,18 @@
       "client": "Ringier AG",
       "clientUrl": "https://www.ringier-advertising.ch/de/brand/style/",
       "cover": {
-        "src": "/images/illustration-fall-2.png",
+        "src": "/images/Mentos_Gum_turntable.mov.png",
         "alt": "Typisches Herbstessen, gemischt mit Accecoires"
       },
       "summary": "Typisches Herbstessen, gemischt mit Accecoires",
-      "description": "Typisches Herbstessen, gemischt mit Accecoires",
+      "description": "Typisches Herbstessen, gemischt mit Accecoires, für die Redaktionstipps der STYLE der Schweizer Illustrierten.",
       "role": "Illustrator",
       "images": [
+        {
+          "src": "/media/illustration-fall-2.png",
+          "alt": "Herbstliche Leckereien mit stylischen Accesoires.",
+          "caption": ""
+        },
         {
           "src": "/media/illustration-fall-1.png",
           "alt": "Herbstliche Berglandschaft gemischt mit Skyline von New York und typischen Apfelschäler und buntem Apfelbaum",
