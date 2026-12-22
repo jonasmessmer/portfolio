@@ -76,6 +76,11 @@ collections:
                   - label: Alternativtext
                     name: alt
                     widget: string
+              - label: Coverbild auf der Detailseite anzeigen
+                name: showCoverInDetail
+                widget: boolean
+                default: true
+                hint: Deaktivieren, wenn das Cover eine Collage ist, die nur auf der Startseite erscheinen soll.
               - label: Kurzbeschreibung
                 name: summary
                 widget: text

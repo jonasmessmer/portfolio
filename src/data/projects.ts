@@ -20,6 +20,7 @@ export type Project = {
   client: string;
   clientUrl?: string;
   cover: ProjectMedia;
+  showCoverInDetail?: boolean;
   summary: string;
   description: string;
   role: string;
