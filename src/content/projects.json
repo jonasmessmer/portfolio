@@ -97,6 +97,36 @@
       "videoTitle": ""
     },
     {
+      "order": 30,
+      "title": "Editorial Illustration Herbst",
+      "slug": "illustration-herbst",
+      "categories": [
+        "Editorial"
+      ],
+      "tags": [
+        "Editorial Illustration",
+        "Fall",
+        "Fashion Magazin"
+      ],
+      "year": "2026",
+      "client": "Ringier AG",
+      "clientUrl": "https://www.ringier-advertising.ch/de/brand/style/",
+      "cover": {
+        "src": "/images/illustration-fall-2.png",
+        "alt": "Typisches Herbstessen, gemischt mit Accecoires"
+      },
+      "summary": "Typisches Herbstessen, gemischt mit Accecoires",
+      "description": "Typisches Herbstessen, gemischt mit Accecoires",
+      "role": "Illustrator",
+      "images": [
+        {
+          "src": "/media/illustration-fall-1.png",
+          "alt": "Herbstliche Berglandschaft gemischt mit Skyline von New York und typischen Apfelschäler und buntem Apfelbaum",
+          "caption": ""
+        }
+      ]
+    },
+    {
       "order": 25,
       "title": "Projekt 02",
       "slug": "projekt-02",
@@ -134,36 +164,6 @@
       "videoPoster": "",
       "videoSrc": "",
       "videoTitle": ""
-    },
-    {
-      "order": 30,
-      "title": "Editorial Illustration Herbst",
-      "slug": "illustration-herbst",
-      "categories": [
-        "Editorial"
-      ],
-      "tags": [
-        "Editorial Illustration",
-        "Fall",
-        "Fashion Magazin"
-      ],
-      "year": "2026",
-      "client": "Ringier AG",
-      "clientUrl": "https://www.ringier-advertising.ch/de/brand/style/",
-      "cover": {
-        "src": "/images/illustration-fall-2.png",
-        "alt": "Typisches Herbstessen, gemischt mit Accecoires"
-      },
-      "summary": "Typisches Herbstessen, gemischt mit Accecoires",
-      "description": "Typisches Herbstessen, gemischt mit Accecoires",
-      "role": "Illustrator",
-      "images": [
-        {
-          "src": "/media/illustration-fall-1.png",
-          "alt": "Herbstliche Berglandschaft gemischt mit Skyline von New York und typischen Apfelschäler und buntem Apfelbaum",
-          "caption": ""
-        }
-      ]
     }
   ]
 }
