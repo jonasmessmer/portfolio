@@ -161,18 +161,7 @@
       "summary": "Platzhalter für eine kurze Projektbeschreibung.",
       "description": "Platzhalter: Ergänze hier einen kurzen Text zur Geschichte, zum Kontext und zur visuellen Idee.",
       "role": "Platzhalter für deine Rolle im Projekt",
-      "images": [
-        {
-          "src": "/images/green-rooms-detail.svg",
-          "alt": "Zusätzliche Beispielillustration als Platzhalter für Projekt 02",
-          "caption": "Bildunterschrift als Platzhalter"
-        },
-        {
-          "src": "/images/green-rooms-studies.svg",
-          "alt": "Form- und Farbstudien als Platzhalter für Projekt 02",
-          "caption": "Skizzen oder Making-of als Platzhalter"
-        }
-      ],
+      "images": [],
       "category": "",
       "video": null,
       "videoPoster": "",
