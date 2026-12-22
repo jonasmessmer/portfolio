@@ -181,6 +181,11 @@
       "role": "Illustration und Gestaltung",
       "images": [
         {
+          "src": "/images/flyer-schaffhausen-illustration.png",
+          "alt": "Wimmelbild",
+          "caption": ""
+        },
+        {
           "src": "/images/flyer-schaffhausen-photo-1.jpg",
           "alt": "Gedruckte Flyer des Kinder- und Jugenddienstes auf einer Straße mit roten und weißen Markierungen",
           "caption": "Flyer im Einsatz"
@@ -191,8 +196,8 @@
           "caption": "Flyer, Innenansicht"
         },
         {
-          "src": "/images/flyer-schaffhausen-illustration.png",
-          "alt": "Wimmelbild",
+          "src": "/media/illu stadt.mp4",
+          "alt": "Timelapse Stadt",
           "caption": ""
         }
       ],
