@@ -352,7 +352,7 @@
       ],
       "tags": [
         "Sommer",
-        "Colorful"
+        "Farbig"
       ],
       "year": "2025",
       "client": "Ringier AG",
@@ -374,6 +374,46 @@
         {
           "src": "/media/Sommertipps_02.png",
           "alt": "Sommerliche Illustration, farbenfroh und verspielt",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "order": 100,
+      "title": "Herbst",
+      "slug": "herbst-illustration",
+      "categories": [
+        "Editorial"
+      ],
+      "tags": [
+        "Herbst",
+        "Farbig"
+      ],
+      "year": "2025",
+      "client": "Ringier AG",
+      "clientUrl": "",
+      "cover": {
+        "src": "/images/Illustration_Herbst_opener.png",
+        "alt": "Farbige Illustration zum Herbst."
+      },
+      "showCoverInDetail": true,
+      "summary": "Die Tage werden kürzer, die Nächte länger, die Garderobe wechselt. Zeit für die besten Tipps der STYLE-Redaktion für die kühlere Jahreszeit, farbenfroh und verspielt illustriert.",
+      "description": "Die Tage werden kürzer, die Nächte länger, die Garderobe wechselt. Zeit für die besten Tipps der STYLE-Redaktion für die kühlere Jahreszeit, farbenfroh und verspielt illustriert.",
+      "role": "Illustrator",
+      "images": [
+        {
+          "src": "/media/Unbenanntes_Projekt 1DS.png",
+          "alt": "Farbige Illustration zum Herbst.",
+          "caption": ""
+        },
+        {
+          "src": "/media/Herbst-01.png",
+          "alt": "Farbige Illustration zum Herbst.",
+          "caption": ""
+        },
+        {
+          "src": "/media/Herbst-02.png",
+          "alt": "Farbige Illustration zum Herbst.",
           "caption": ""
         }
       ]
