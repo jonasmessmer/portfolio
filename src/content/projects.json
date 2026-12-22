@@ -5,7 +5,8 @@
       "title": "Flower Plakat",
       "slug": "flower-plakat",
       "categories": [
-        "Stillleben"
+        "Stillleben",
+        "Freies Projekt"
       ],
       "tags": [
         "plakat",
@@ -28,7 +29,7 @@
           "caption": "Bildunterschrift als Platzhalter"
         },
         {
-          "src": "/images/FLOWERS-low.mov",
+          "src": "/media/flowers.mp4",
           "alt": "Prozess der Illustration",
           "caption": "Skizzen oder Making-of als Platzhalter"
         }
