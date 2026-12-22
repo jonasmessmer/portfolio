@@ -342,6 +342,41 @@
           "caption": ""
         }
       ]
+    },
+    {
+      "order": 90,
+      "title": "Sommer Vibes",
+      "slug": "sommer-illustration",
+      "categories": [
+        "Editorial"
+      ],
+      "tags": [
+        "Sommer",
+        "Colorful"
+      ],
+      "year": "2025",
+      "client": "Ringier AG",
+      "clientUrl": "",
+      "cover": {
+        "src": "/images/teaser.png",
+        "alt": "Sommerliche Illustration, farbenfroh und verspielt"
+      },
+      "showCoverInDetail": false,
+      "summary": "Sommer, Sonne, Sonnenschein, wer kennt's nicht? Aber die STYLE-Redaktion hat die perfekten Tipps für die heisse Jahreszeit, unterstützt durch farbenfrohe und verspielte Illustrationen.",
+      "description": "Sommer, Sonne, Sonnenschein, wer kennt's nicht? Aber die STYLE-Redaktion hat die perfekten Tipps für die heisse Jahreszeit, unterstützt durch farbenfrohe und verspielte Illustrationen.",
+      "role": "Illustrator",
+      "images": [
+        {
+          "src": "/media/Sommertipps_01.png",
+          "alt": "Sommerliche Illustration, farbenfroh und verspielt",
+          "caption": ""
+        },
+        {
+          "src": "/media/Sommertipps_02.png",
+          "alt": "Sommerliche Illustration, farbenfroh und verspielt",
+          "caption": ""
+        }
+      ]
     }
   ]
 }
