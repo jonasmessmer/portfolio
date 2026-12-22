@@ -198,7 +198,7 @@
         "src": "/images/Kuh-Schwinger.png",
         "alt": "Schwinger hält Kuh hoch."
       },
-      "showCoverInDetail": true,
+      "showCoverInDetail": false,
       "summary": "Schwinger hält Kuh hoch.",
       "description": "Schwinger hält Kuh hoch.",
       "role": "Illustrator",
