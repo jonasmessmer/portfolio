@@ -207,6 +207,16 @@
           "src": "/media/Kuh-Schwinger-Editorial.png",
           "alt": "Editoral Illustration Facts&Figures",
           "caption": ""
+        },
+        {
+          "src": "/media/kuh.png",
+          "alt": "Kuh",
+          "caption": ""
+        },
+        {
+          "src": "/media/schwinger.png",
+          "alt": "Schwinger",
+          "caption": ""
         }
       ]
     },
