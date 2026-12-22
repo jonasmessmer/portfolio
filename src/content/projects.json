@@ -256,6 +256,41 @@
           "caption": ""
         }
       ]
+    },
+    {
+      "order": 70,
+      "title": "Moder vs. Oldschool",
+      "slug": "car-illustration",
+      "categories": [
+        "Editorial"
+      ],
+      "tags": [
+        "Car",
+        "Retro"
+      ],
+      "year": "2021",
+      "client": "Ringier AG",
+      "clientUrl": "",
+      "cover": {
+        "src": "/images/AUTO_EXTRA_KOLUMNE.png",
+        "alt": "Car Illustration"
+      },
+      "showCoverInDetail": true,
+      "summary": "Illustration zu einem Essay über die Tücken der modernen Mobilität. Für die Schweizer Illustrierte: digital läuft alles perfekt, analog macht es einfach mehr Spass.",
+      "description": "Illustration zu einem Essay über die Tücken der modernen Mobilität. Für die Schweizer Illustrierte: digital läuft alles perfekt, analog macht es einfach mehr Spass.",
+      "role": "Illustrator",
+      "images": [
+        {
+          "src": "/media/auto-frühling.png",
+          "alt": "Car Illustration Layout",
+          "caption": ""
+        },
+        {
+          "src": "/media/auto-illustration.png",
+          "alt": "Car Illustration Doublepage",
+          "caption": ""
+        }
+      ]
     }
   ]
 }
