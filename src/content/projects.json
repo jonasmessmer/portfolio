@@ -200,6 +200,11 @@
           "src": "/media/illu stadt.mp4",
           "alt": "Timelapse Stadt",
           "caption": ""
+        },
+        {
+          "src": "/media/illu kids.mp4",
+          "alt": "Timelapse Charakter",
+          "caption": ""
         }
       ],
       "category": "",
