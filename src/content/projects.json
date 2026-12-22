@@ -208,6 +208,43 @@
           "caption": ""
         }
       ]
+    },
+    {
+      "order": 60,
+      "title": "Silvester Tipps",
+      "slug": "illustration-silvester",
+      "categories": [
+        "Editorial",
+        "Isometrisch"
+      ],
+      "tags": [
+        "Editorial Illustration",
+        "Silvester",
+        "Isometrisch"
+      ],
+      "year": "2026",
+      "client": "Ringier AG",
+      "clientUrl": "https://www.schweizer-illustrierte.ch/",
+      "cover": {
+        "src": "/images/silvester-cover.png",
+        "alt": "Wimmelbild Silvester Tipps"
+      },
+      "showCoverInDetail": false,
+      "summary": "Jedes Jahr dasselbe? Dieses Jahr wird anders.\n\nZum Jahreswechsel hat sich die Redaktion des STYLE Magazins Vorsätze gefasst, oder sich ganz bewusst dagegen entschieden. Zu ihren persönlichen Tipps erstellte ich eine wilde, bunte, verspielte Illustration.",
+      "description": "Jedes Jahr dasselbe? Dieses Jahr wird anders.\n\nZum Jahreswechsel hat sich die Redaktion des STYLE Magazins Vorsätze gefasst, oder sich ganz bewusst dagegen entschieden. Zu ihren persönlichen Tipps erstellte ich eine wilde, bunte, verspielte Illustration.",
+      "role": "Illustrator",
+      "images": [
+        {
+          "src": "/media/Silvester-Tipps-01.png",
+          "alt": "Doppelseite Illustration Silvester Tipps",
+          "caption": "Vorsätze fassen oder es bewusst lassen: Für das STYLE Magazin habe ich die Neujahrstipps der Redaktion illustriert."
+        },
+        {
+          "src": "/media/Silvester-Tipps-02.png",
+          "alt": "Einzelseite Illustration Silvester Tipps",
+          "caption": "Vorsätze fassen oder es bewusst lassen: Für das STYLE Magazin habe ich die Neujahrstipps der Redaktion illustriert."
+        }
+      ]
     }
   ]
 }
