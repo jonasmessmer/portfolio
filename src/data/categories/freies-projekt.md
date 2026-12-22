@@ -1,3 +1,0 @@
----
-title: Freies Projekt
----
