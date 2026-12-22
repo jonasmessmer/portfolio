@@ -19,6 +19,7 @@
         "src": "/images/Unbenanntes_Projekt.jpg",
         "alt": "Blumen im Glas."
       },
+      "showCoverInDetail": true,
       "summary": "Freies Illustrationsprojekt, soll die vergänglichkeit der Zeit Symbolisieren. Einerseitz dir Frühlingsblumen, mit frischem Tau, anderseits lampende Köpfe und die Spinnwebe, welche sich die Zeit bereits zurückholt.",
       "description": "Freies Illustrationsprojekt, soll die vergänglichkeit der Zeit Symbolisieren. Einerseitz dir Frühlingsblumen, mit frischem Tau, anderseits lampende Köpfe und die Spinnwebe, welche sich die Zeit bereits zurückholt.",
       "role": "Illustrator",
@@ -60,6 +61,7 @@
         "src": "/images/Girl_&_Boy.png",
         "alt": "Gelb-schwarze Illustration für den Flyer des Kinder- und Jugenddienstes Schaffhausen"
       },
+      "showCoverInDetail": true,
       "summary": "Flyer mit individueller Illustration für den Kinder- und Jugenddienst Schaffhausen.",
       "description": "Ein Flyer, der den Kinder- und Jugenddienst Schaffhausen offen und nahbar präsentiert. Die eigens entwickelte Illustration in den Farben des Kantons verbindet spielerische Details mit einer klaren, vertrauensvollen Ansprache.",
       "role": "Illustration und Gestaltung",
@@ -115,6 +117,7 @@
         "src": "/images/Mentos_Gum_turntable.mov.png",
         "alt": "Typisches Herbstessen, gemischt mit Accecoires"
       },
+      "showCoverInDetail": false,
       "summary": "Typisches Herbstessen, gemischt mit Accecoires",
       "description": "Typisches Herbstessen, gemischt mit Accecoires, für die Redaktionstipps der STYLE der Schweizer Illustrierten.",
       "role": "Illustrator",
@@ -154,6 +157,7 @@
         "src": "/images/revolution.jpg",
         "alt": "Illustration einer Person mit Flagge auf einem Fahrzeug in einer brennenden Straßenszene"
       },
+      "showCoverInDetail": true,
       "summary": "Platzhalter für eine kurze Projektbeschreibung.",
       "description": "Platzhalter: Ergänze hier einen kurzen Text zur Geschichte, zum Kontext und zur visuellen Idee.",
       "role": "Platzhalter für deine Rolle im Projekt",
@@ -193,6 +197,7 @@
         "src": "/images/Kuh-Schwinger.png",
         "alt": "Schwinger hält Kuh hoch."
       },
+      "showCoverInDetail": true,
       "summary": "Schwinger hält Kuh hoch.",
       "description": "Schwinger hält Kuh hoch.",
       "role": "Illustrator",
