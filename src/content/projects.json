@@ -42,7 +42,7 @@
     },
     {
       "order": 20,
-      "title": "Flyer",
+      "title": "Wimmelstadt Schaffhausen",
       "slug": "flyer-schaffhausen",
       "categories": [
         "Figuren",
@@ -61,7 +61,7 @@
         "src": "/images/Girl_&_Boy.png",
         "alt": "Gelb-schwarze Illustration für den Flyer des Kinder- und Jugenddienstes Schaffhausen"
       },
-      "showCoverInDetail": true,
+      "showCoverInDetail": false,
       "summary": "Flyer mit individueller Illustration für den Kinder- und Jugenddienst Schaffhausen.",
       "description": "Ein Flyer, der den Kinder- und Jugenddienst Schaffhausen offen und nahbar präsentiert. Die eigens entwickelte Illustration in den Farben des Kantons verbindet spielerische Details mit einer klaren, vertrauensvollen Ansprache.",
       "role": "Illustration und Gestaltung",
