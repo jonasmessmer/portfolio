@@ -41,6 +41,62 @@
       "videoTitle": ""
     },
     {
+      "order": 50,
+      "title": "Flyer",
+      "slug": "flyer-schaffhausen",
+      "categories": [
+        "Figuren",
+        "Flyer"
+      ],
+      "tags": [
+        "Flyer",
+        "Schaffhausen",
+        "Isometrisch"
+      ],
+      "year": "2022",
+      "client": "Kinder- und Jugenddienst Schaffhausen",
+      "clientUrl": "https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Erziehungsdepartement/Dienststelle-Sport--Familie-und-Jugend/Kinder--und-Jugenddienst-58540-DE.html",
+      "cover": {
+        "src": "/images/Girl_&_Boy.png",
+        "alt": "Gelb-schwarze Illustration für den Flyer des Kinder- und Jugenddienstes Schaffhausen"
+      },
+      "summary": "Flyer mit individueller Illustration für den Kinder- und Jugenddienst Schaffhausen.",
+      "description": "Ein Flyer, der den Kinder- und Jugenddienst Schaffhausen offen und nahbar präsentiert. Die eigens entwickelte Illustration in den Farben des Kantons verbindet spielerische Details mit einer klaren, vertrauensvollen Ansprache.",
+      "role": "Illustration und Gestaltung",
+      "images": [
+        {
+          "src": "/images/flyer-schaffhausen-illustration.png",
+          "alt": "Wimmelbild",
+          "caption": ""
+        },
+        {
+          "src": "/images/flyer-schaffhausen-photo-1.jpg",
+          "alt": "Gedruckte Flyer des Kinder- und Jugenddienstes auf einer Straße mit roten und weißen Markierungen",
+          "caption": "Flyer im Einsatz"
+        },
+        {
+          "src": "/images/flyer-schaffhausen-photo-2.jpg",
+          "alt": "Aufgeschlagener Flyer mit Illustration und Informationen zum Kinder- und Jugenddienst auf einer Straße",
+          "caption": "Flyer, Innenansicht"
+        },
+        {
+          "src": "/media/illu stadt.mp4",
+          "alt": "Timelapse Stadt",
+          "caption": ""
+        },
+        {
+          "src": "/media/illu kids.mp4",
+          "alt": "Timelapse Charakter",
+          "caption": ""
+        }
+      ],
+      "category": "",
+      "video": null,
+      "videoPoster": "",
+      "videoSrc": "",
+      "videoTitle": ""
+    },
+    {
       "order": 20,
       "title": "Projekt 02",
       "slug": "projekt-02",
@@ -149,62 +205,6 @@
           "src": "/images/sunday-market-studies.svg",
           "alt": "Farb- und Motivstudien als Platzhalter für Projekt 04",
           "caption": "Skizzen oder Making-of als Platzhalter"
-        }
-      ],
-      "category": "",
-      "video": null,
-      "videoPoster": "",
-      "videoSrc": "",
-      "videoTitle": ""
-    },
-    {
-      "order": 50,
-      "title": "Flyer",
-      "slug": "flyer-schaffhausen",
-      "categories": [
-        "Figuren",
-        "Flyer"
-      ],
-      "tags": [
-        "Flyer",
-        "Schaffhausen",
-        "Isometrisch"
-      ],
-      "year": "2022",
-      "client": "Kinder- und Jugenddienst Schaffhausen",
-      "clientUrl": "https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Erziehungsdepartement/Dienststelle-Sport--Familie-und-Jugend/Kinder--und-Jugenddienst-58540-DE.html",
-      "cover": {
-        "src": "/images/Girl_&_Boy.png",
-        "alt": "Gelb-schwarze Illustration für den Flyer des Kinder- und Jugenddienstes Schaffhausen"
-      },
-      "summary": "Flyer mit individueller Illustration für den Kinder- und Jugenddienst Schaffhausen.",
-      "description": "Ein Flyer, der den Kinder- und Jugenddienst Schaffhausen offen und nahbar präsentiert. Die eigens entwickelte Illustration in den Farben des Kantons verbindet spielerische Details mit einer klaren, vertrauensvollen Ansprache.",
-      "role": "Illustration und Gestaltung",
-      "images": [
-        {
-          "src": "/images/flyer-schaffhausen-illustration.png",
-          "alt": "Wimmelbild",
-          "caption": ""
-        },
-        {
-          "src": "/images/flyer-schaffhausen-photo-1.jpg",
-          "alt": "Gedruckte Flyer des Kinder- und Jugenddienstes auf einer Straße mit roten und weißen Markierungen",
-          "caption": "Flyer im Einsatz"
-        },
-        {
-          "src": "/images/flyer-schaffhausen-photo-2.jpg",
-          "alt": "Aufgeschlagener Flyer mit Illustration und Informationen zum Kinder- und Jugenddienst auf einer Straße",
-          "caption": "Flyer, Innenansicht"
-        },
-        {
-          "src": "/media/illu stadt.mp4",
-          "alt": "Timelapse Stadt",
-          "caption": ""
-        },
-        {
-          "src": "/media/illu kids.mp4",
-          "alt": "Timelapse Charakter",
-          "caption": ""
         }
       ],
       "category": "",
