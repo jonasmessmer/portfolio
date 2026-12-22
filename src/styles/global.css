@@ -1100,7 +1100,8 @@ h2 em {
   display: none;
 }
 
-.project-info-thumbnails img {
+.project-info-thumbnails img,
+.project-info-thumbnails video {
   width: clamp(68px, 6vw, 96px);
   height: clamp(78px, 7.5vw, 120px);
   flex: 0 0 auto;
@@ -1128,17 +1129,17 @@ h2 em {
 .project-info-heading h2 {
   margin: 0;
   font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(30px, 2.8vw, 42px);
+  font-size: clamp(26px, 2.4vw, 34px);
   font-weight: 400;
   letter-spacing: -0.04em;
   line-height: 1.1;
 }
 
 .project-info-titleline .detail-tags {
-  gap: 10px;
+  gap: 8px;
   color: var(--ink);
   font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(20px, 2vw, 30px);
+  font-size: 14px;
   font-weight: 400;
 }
 
@@ -1615,11 +1616,7 @@ h2 em {
   }
 
   .project-info-heading h2 {
-    font-size: clamp(28px, 8vw, 36px);
-  }
-
-  .project-info-titleline .detail-tags {
-    font-size: clamp(18px, 5vw, 24px);
+    font-size: clamp(24px, 6vw, 30px);
   }
 
   .project-info-client {

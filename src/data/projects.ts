@@ -32,7 +32,8 @@ export type Project = {
   };
 };
 
-type ProjectEntry = Omit<Project, "video"> & {
+type ProjectEntry = Omit<Project, "images" | "video"> & {
+  images?: ProjectMedia[] | null;
   video?: Project["video"] | null;
   videoSrc?: string | null;
   videoTitle?: string;
@@ -53,14 +54,14 @@ export const isVideoMedia = (src: string) =>
   /\.(?:mp4|mov|m4v|webm|ogv|ogg)(?:[?#].*)?$/i.test(src);
 
 export const projects: Project[] = projectData.projects
-  .map(({ video, videoSrc, videoTitle, videoPoster, ...project }: ProjectEntry) => {
+  .map(({ video, videoSrc, videoTitle, videoPoster, images, ...project }: ProjectEntry) => {
     const videoPath = videoSrc || video?.src;
     const posterPath = videoPoster || video?.poster;
 
     return {
       ...project,
       cover: resolveMedia(project.cover),
-      images: project.images.map(resolveMedia),
+      images: (images ?? []).map(resolveMedia),
       ...(videoPath && {
         video: {
           src: resolveMediaPath(videoPath),

@@ -114,13 +114,32 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 
           <div class="project-info-content">
             <div class="project-info-thumbnails" aria-hidden="true">
-              {galleryImages.filter((media) => !isVideoMedia(media.src)).map((image, index) => (
-                <img
-                  src={image.src}
-                  alt=""
-                  loading={index === 0 ? "eager" : "lazy"}
-                />
+              {galleryImages.map((media, index) => (
+                isVideoMedia(media.src) ? (
+                  <video autoplay loop muted playsinline preload="metadata" aria-hidden="true">
+                    <source src={media.src} />
+                  </video>
+                ) : (
+                  <img
+                    src={media.src}
+                    alt=""
+                    loading={index === 0 ? "eager" : "lazy"}
+                  />
+                )
               ))}
+              {project.video && (
+                <video
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                  poster={project.video.poster}
+                  aria-hidden="true"
+                >
+                  <source src={project.video.src} />
+                </video>
+              )}
             </div>
 
             <div class="project-info-identity">

@@ -94,6 +94,8 @@ collections:
                 name: images
                 widget: list
                 collapsed: true
+                required: false
+                hint: "Optional: Das Cover genügt, wenn es keine weiteren Bilder oder Videos gibt."
                 fields:
                   - label: Datei (Bild oder Video)
                     name: src
