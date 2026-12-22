@@ -41,7 +41,7 @@
       "videoTitle": ""
     },
     {
-      "order": 50,
+      "order": 20,
       "title": "Flyer",
       "slug": "flyer-schaffhausen",
       "categories": [
@@ -97,7 +97,7 @@
       "videoTitle": ""
     },
     {
-      "order": 20,
+      "order": 25,
       "title": "Projekt 02",
       "slug": "projekt-02",
       "categories": [
