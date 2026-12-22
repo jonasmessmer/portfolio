@@ -140,6 +140,29 @@
       ]
     },
     {
+      "order": 31,
+      "title": "Ayran",
+      "slug": "ayran",
+      "categories": [
+        "Stillleben"
+      ],
+      "tags": [
+        "Ayran"
+      ],
+      "year": "2026",
+      "client": "frei",
+      "clientUrl": "",
+      "cover": {
+        "src": "/images/ayran.png",
+        "alt": "ayran im Literpack als Stilleben gemalt"
+      },
+      "showCoverInDetail": true,
+      "summary": "Ayran im Literpack als Stilleben gemalt.",
+      "description": "Ayran im Literpack als Stilleben gemalt.",
+      "role": "Illustrator",
+      "images": []
+    },
+    {
       "order": 45,
       "title": "Herbst",
       "slug": "herbst-illustration",
