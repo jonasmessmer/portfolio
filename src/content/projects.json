@@ -98,6 +98,36 @@
       "videoTitle": ""
     },
     {
+      "order": 25,
+      "title": "midnight moves",
+      "slug": "cat",
+      "categories": [
+        "Motion"
+      ],
+      "tags": [
+        "Katze",
+        "Spiel"
+      ],
+      "year": "2026",
+      "client": "Frei",
+      "clientUrl": "",
+      "cover": {
+        "src": "/images/pasted-image-1797984985243.png",
+        "alt": "Katze spielt in Box Animation"
+      },
+      "showCoverInDetail": false,
+      "summary": "Um Mitternacht wird meine Katze aktiv. Ihre Kreativität ist dabei ungeschlagen.",
+      "description": "Um Mitternacht wird meine Katze aktiv. Ihre Kreativität ist dabei ungeschlagen.",
+      "role": "Dompteur",
+      "images": [
+        {
+          "src": "/media/Unbenanntes_Projekt.mp4",
+          "alt": "Katze spielt in Box Animation",
+          "caption": ""
+        }
+      ]
+    },
+    {
       "order": 30,
       "title": "Editorial Illustration Herbst",
       "slug": "illustration-herbst",
