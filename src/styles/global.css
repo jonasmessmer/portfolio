@@ -462,6 +462,7 @@ h2 em {
 
 .project-image {
   position: relative;
+  aspect-ratio: 2 / 3;
   overflow: hidden;
   border-radius: 6px;
   background: var(--filter-pill-surface);
@@ -470,13 +471,13 @@ h2 em {
 .project-image-link {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
 }
 
 .project-image img,
 .project-image video {
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: contain;
   transition: filter 180ms ease;
 }
@@ -511,6 +512,8 @@ h2 em {
   color: var(--ink);
   font-size: 20px;
   font-weight: 800;
+  line-height: 1.15;
+  min-height: 2.3em;
   letter-spacing: -0.035em;
 }
 
