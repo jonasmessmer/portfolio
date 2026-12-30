@@ -1409,6 +1409,10 @@ h2 em {
     padding-top: 120px;
   }
 
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .work-view-toggle {
     top: 66px;
     right: 16px;
