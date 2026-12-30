@@ -45,6 +45,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
           project.cover,
           ...project.images.filter((media) => !isVideoMedia(media.src)),
         ];
+        const coverIsVideo = isVideoMedia(project.cover.src);
         const projectHref = `${baseUrl}projects/${project.slug}/`;
 
         return (
@@ -57,11 +58,24 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
             <div class="project-image">
               <a class="project-image-link" href={projectHref} aria-label={`Open ${project.title}`}>
                 <img
-                  src={project.cover.src}
+                  src={coverIsVideo ? undefined : project.cover.src}
                   alt={project.cover.alt}
                   data-preview-image
                   loading={index > 1 ? "lazy" : "eager"}
+                  hidden={coverIsVideo}
                 />
+                <video
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload={index > 1 ? "none" : "metadata"}
+                  aria-label={project.cover.alt}
+                  data-preview-video
+                  hidden={!coverIsVideo}
+                >
+                  {coverIsVideo && <source src={project.cover.src} />}
+                </video>
               </a>
               {previewSlides.length > 1 && (
                 <>
@@ -91,6 +105,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
                   data-preview-slide
                   data-src={slide.src}
                   data-alt={slide.alt}
+                  data-is-video={isVideoMedia(slide.src)}
                 />
               ))}
             </div>
@@ -197,20 +212,21 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 
   projectPreviews.forEach((preview) => {
     const image = preview.querySelector<HTMLImageElement>("[data-preview-image]");
+    const video = preview.querySelector<HTMLVideoElement>("[data-preview-video]");
     const counter = preview.querySelector<HTMLElement>("[data-preview-count]");
     const slides = Array.from(preview.querySelectorAll<HTMLElement>("[data-preview-slide]")).map((slide) => {
-      const { src, alt } = slide.dataset;
+      const { src, alt, isVideo } = slide.dataset;
 
       if (!src || alt === undefined) {
-        throw new Error("Project preview slide is missing image data.");
+        throw new Error("Project preview slide is missing media data.");
       }
 
-      return { src, alt };
+      return { src, alt, isVideo: isVideo === "true" };
     });
 
     if (slides.length < 2) return;
-    if (!image || !counter) {
-      throw new Error("Project preview controls are missing their image or counter.");
+    if (!image || !video || !counter) {
+      throw new Error("Project preview controls are missing their media or counter.");
     }
 
     let activeSlide = 0;
@@ -224,12 +240,29 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
         }
 
         activeSlide = (activeSlide + direction + slides.length) % slides.length;
-        image.src = slides[activeSlide].src;
-        image.alt = slides[activeSlide].alt;
+        const activeMedia = slides[activeSlide];
+        image.hidden = activeMedia.isVideo;
+        video.hidden = !activeMedia.isVideo;
+
+        if (activeMedia.isVideo) {
+          const source = video.querySelector<HTMLSourceElement>("source");
+          if (!source) {
+            throw new Error("Project video preview is missing its source element.");
+          }
+
+          source.src = activeMedia.src;
+          video.setAttribute("aria-label", activeMedia.alt);
+          video.load();
+        } else {
+          video.pause();
+          image.src = activeMedia.src;
+          image.alt = activeMedia.alt;
+        }
+
         counter.textContent = `${activeSlide + 1} / ${slides.length}`;
 
         if (!prefersReducedMotion.matches) {
-          image.animate([{ opacity: 0.65 }, { opacity: 1 }], {
+          (activeMedia.isVideo ? video : image).animate([{ opacity: 0.65 }, { opacity: 1 }], {
             duration: 180,
             easing: "ease-out",
           });

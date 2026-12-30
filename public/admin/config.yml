@@ -70,9 +70,13 @@ collections:
                 name: cover
                 widget: object
                 fields:
-                  - label: Bild
+                  - label: Bild, GIF oder Video
                     name: src
-                    widget: image
+                    widget: file
+                    accept: image/*,video/mp4,video/quicktime,video/webm,video/ogg,.gif,.mp4,.mov,.m4v,.webm,.ogv,.ogg
+                    hint: GIFs spielen automatisch und endlos ab. Videos werden stumm und in Endlosschleife angezeigt; MP4 (H.264) wird empfohlen.
+                    media_folder: /public/images
+                    public_folder: /images
                   - label: Alternativtext
                     name: alt
                     widget: string

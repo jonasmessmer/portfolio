@@ -15,7 +15,7 @@ npm run dev
 
 ## Projekte über die CMS-Maske bearbeiten
 
-Die Projekte werden in `src/content/projects.json` gepflegt. Die Bearbeitungsmaske unter `/admin/` enthält Titel, URL-Slug, Reihenfolge, Kategorie, Tags, Frontpage-Cover samt Alternativtext, Galerie, Auftraggeber und Beschreibungen.
+Die Projekte werden in `src/content/projects.json` gepflegt. Die Bearbeitungsmaske unter `/admin/` enthält Titel, URL-Slug, Reihenfolge, Kategorie, Tags, Frontpage-Cover samt Alternativtext, Galerie, Auftraggeber und Beschreibungen. Als Cover sind auch GIFs und Videos möglich; Videos werden auf der Startseite stumm und in Endlosschleife abgespielt.
 
 Für lokale Änderungen:
 

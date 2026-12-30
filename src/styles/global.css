@@ -473,14 +473,16 @@ h2 em {
   height: auto;
 }
 
-.project-image img {
+.project-image img,
+.project-image video {
   width: 100%;
   height: auto;
   object-fit: contain;
   transition: filter 180ms ease;
 }
 
-.project-card:hover .project-image img {
+.project-card:hover .project-image img,
+.project-card:hover .project-image video {
   filter: saturate(1.12);
 }
 
