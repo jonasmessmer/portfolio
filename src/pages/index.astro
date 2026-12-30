@@ -214,6 +214,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
   projectPreviews.forEach((preview) => {
     const image = preview.querySelector<HTMLImageElement>("[data-preview-image]");
     const video = preview.querySelector<HTMLVideoElement>("[data-preview-video]");
+    const mediaFrame = preview.querySelector<HTMLElement>(".project-image");
     const counter = preview.querySelector<HTMLElement>("[data-preview-count]");
     const slides = Array.from(preview.querySelectorAll<HTMLElement>("[data-preview-slide]")).map((slide) => {
       const { src, alt, isVideo } = slide.dataset;
@@ -225,9 +226,35 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
       return { src, alt, isVideo: isVideo === "true" };
     });
 
+    if (!image || !video || !mediaFrame) {
+      throw new Error("Project preview is missing its cover media or frame.");
+    }
+
+    const lockFrameToCover = () => {
+      const width = video.hidden ? image.naturalWidth : video.videoWidth;
+      const height = video.hidden ? image.naturalHeight : video.videoHeight;
+
+      if (width > 0 && height > 0) {
+        mediaFrame.style.aspectRatio = `${width} / ${height}`;
+        mediaFrame.classList.add("is-frame-locked");
+      }
+    };
+
+    if (video.hidden) {
+      if (image.complete && image.naturalWidth > 0) {
+        lockFrameToCover();
+      } else {
+        image.addEventListener("load", lockFrameToCover, { once: true });
+      }
+    } else if (video.readyState >= HTMLMediaElement.HAVE_METADATA) {
+      lockFrameToCover();
+    } else {
+      video.addEventListener("loadedmetadata", lockFrameToCover, { once: true });
+    }
+
     if (slides.length < 2) return;
-    if (!image || !video || !counter) {
-      throw new Error("Project preview controls are missing their media or counter.");
+    if (!counter) {
+      throw new Error("Project preview controls are missing their counter.");
     }
 
     let activeSlide = 0;
